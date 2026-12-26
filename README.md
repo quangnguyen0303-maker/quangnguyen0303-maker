@@ -12,6 +12,9 @@
 
 <!-- Quick Contact & Profile Badges -->
 <p>
+  <a href="https://www.linkedin.com/in/quang-nguy%E1%BB%85n-d%C6%B0%C6%A1ng-thi%E1%BB%81u-959900398/">
+    <img src="https://img.shields.io/badge/LinkedIn-Thi%E1%BB%81u%20Quang-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
   <a href="mailto:quang.nguyen0303@hcmut.edu.vn">
     <img src="https://img.shields.io/badge/Email-quang.nguyen0303%40hcmut.edu.vn-0EA5E9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
@@ -57,6 +60,16 @@
 
 ---
 
+### 🚀 Featured Projects
+
+| Project | Status | Highlights |
+| :--- | :---: | :--- |
+| **OVERKILL** | ![Featured](https://img.shields.io/badge/Featured-0EA5E9?style=flat-square) | Flagship personal project — *repo & details coming soon* |
+| **SWARM** | ![Featured](https://img.shields.io/badge/Featured-38BDF8?style=flat-square) | Swarm system project — *repo & details coming soon* |
+| **MEGA SWARM** | ![Featured](https://img.shields.io/badge/Featured-06B6D4?style=flat-square) | Large-scale evolution of SWARM — *repo & details coming soon* |
+
+---
+
 ### 🎯 Current Focus & Interests
 
 | Area | What I'm Working On |
@@ -81,6 +94,7 @@
 
 Always happy to connect, collaborate on student or open-source projects, or chat about software engineering and developer tools!
 
+- 💼 **LinkedIn:** [Nguyễn Dương Thiều Quang](https://www.linkedin.com/in/quang-nguy%E1%BB%85n-d%C6%B0%C6%A1ng-thi%E1%BB%81u-959900398/)
 - 📧 **Email:** [quang.nguyen0303@hcmut.edu.vn](mailto:quang.nguyen0303@hcmut.edu.vn)
 - 🐙 **GitHub:** [@quangnguyen0303-maker](https://github.com/quangnguyen0303-maker)
 
