@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 95" width="100%">
+  <defs>
+    <linearGradient id="w1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="50%" stop-color="#1E3A8A" />
+      <stop offset="100%" stop-color="#06B6D4" />
+    </linearGradient>
+    <linearGradient id="w2" x1="100%" y1="0%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#082F49" stop-opacity="0.7" />
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.55" />
+      <stop offset="100%" stop-color="#6366F1" stop-opacity="0.7" />
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect width="900" height="95" rx="12" />
+    </clipPath>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <g>
+      <path d="M0,45 C150,85 300,5 450,45 C600,85 750,5 900,45 C1050,85 1200,5 1350,45 C1500,85 1650,5 1800,45 L1800,95 L0,95 Z" fill="url(#w2)">
+        <animateTransform attributeName="transform" type="translate" from="0,0" to="-900,0" dur="10s" repeatCount="indefinite" />
+      </path>
+    </g>
+    <g>
+      <path d="M0,58 C150,18 300,88 450,58 C600,18 750,88 900,58 C1050,18 1200,88 1350,58 C1500,18 1650,88 1800,58 L1800,95 L0,95 Z" fill="url(#w1)">
+        <animateTransform attributeName="transform" type="translate" from="-900,0" to="0,0" dur="7s" repeatCount="indefinite" />
+      </path>
+    </g>
+  </g>
+</svg>
