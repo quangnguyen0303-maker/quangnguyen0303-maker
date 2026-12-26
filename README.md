@@ -70,9 +70,9 @@
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=quangnguyen0303-maker&theme=tokyonight" alt="GitHub Stats" />
   <br /><br />
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen0303-maker/quangnguyen0303-maker/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/quangnguyen0303-maker/quangnguyen0303-maker/output/github-snake.svg" />
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/quangnguyen0303-maker/quangnguyen0303-maker/output/github-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen0303-maker/quangnguyen0303-maker/output/github-snake-dark.svg?v=2" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/quangnguyen0303-maker/quangnguyen0303-maker/output/github-snake.svg?v=2" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/quangnguyen0303-maker/quangnguyen0303-maker/output/github-snake-dark.svg?v=2" width="100%" />
   </picture>
 </div>
 
