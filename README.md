@@ -37,15 +37,15 @@
 - Hybrid **C++20 / Windows API** scanning engine bridged to **Python** via **pybind11**, with a **PySide6 (Qt)** desktop UI and **SQLite** persistence.
 - Supports recursive disk analysis, large-file & duplicate detection, multi-criteria filtering, scan history, and safe Recycle Bin cleanup.
 
-**BKMove** — *C++ Bus Transit & Journey Planning Engine (`CO2003`)*
+**BKMove** — *C++ Bus Transit & Journey Planning Engine*
 - Built a multi-stage **C++17** transit engine from scratch implementing **Singly/Circular Linked Lists**, **QuickSort**, **BST**, **AVL Tree**, **Binary Heap**, **Linear-Probing Hash Table**, and a **Directed Weighted Graph**.
 - Implemented bus route management, **BFS** / **Dijkstra** shortest-path search, travel-time reachability, and fastest-journey routing with at most *K* line transfers.
 
-**Invigilator Assignment Problem** — *Mathematical Modeling* ([`CO2011-261-CC-2352883`](https://github.com/tritrann/CO2011-261-CC-2352883))
-- **Data & SAT (M1):** Built the dataset loader and feasibility-checked busy-matrix generator (`769` records, `73` invigilators, `716` assignments) with SAT test instances.
-- **Optimization (M2):** Formulated the weighted min-max ILP model, cutting peak workload from `16` to `10` with zero hard-constraint or campus violations.
-- **Automata (M3):** Designed 4 minimal scheduling-rule DFAs (`R1–R4`), reducing the minimized product DFA from `1,204` to `296` states (`75.4%`).
-- **Dynamics & Report (M4–M5):** Modeled discrete weekly fatigue dynamics, equilibrium, Jacobian stability (`κ* ≈ 5.6042`), and authored the final LaTeX report.
+**Invigilator Assignment System** — *Scheduling & Optimization Engine* ([Repository](https://github.com/tritrann/CO2011-261-CC-2352883))
+- **Data & SAT:** Built the dataset loader and feasibility-checked busy-matrix generator (`769` records, `73` invigilators, `716` assignments) with SAT test instances.
+- **Optimization:** Formulated the weighted min-max ILP model, cutting peak workload from `16` to `10` with zero hard-constraint or campus violations.
+- **Automata:** Designed 4 minimal scheduling-rule DFAs (`R1–R4`), reducing the minimized product DFA from `1,204` to `296` states (`75.4%`).
+- **Dynamics & Report:** Modeled discrete weekly fatigue dynamics, equilibrium, Jacobian stability (`κ* ≈ 5.6042`), and authored the final LaTeX technical report.
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
