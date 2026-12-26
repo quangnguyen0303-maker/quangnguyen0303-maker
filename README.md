@@ -5,7 +5,7 @@
 
 <!-- Animated Terminal Typing SVG -->
 <a href="https://github.com/quangnguyen0303-maker">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+DeskPilot+%E2%80%94+C%2B%2B20+%2B+pybind11+%2B+PySide6+%2B+SQLite;Computer+Science+Student+%40+HCMUT;Systems+Programming+%C2%B7+Algorithms+%C2%B7+Mathematical+Modeling;Open+to+Collaborations+%26+Engineering+Opportunities" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Computer+Science+Student+%40+HCMUT;Open+to+Collaborations+%26+Engineering+Opportunities" alt="Typing Animation" />
 </a>
 
 <!-- Contact & Live Profile Views Badges -->
