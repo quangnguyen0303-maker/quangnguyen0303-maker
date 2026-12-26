@@ -1,11 +1,11 @@
 <div align="center">
 
 <!-- Custom Animated Cyber-Grid Hero Banner -->
-<img src="./assets/hero.svg" width="100%" alt="Nguyễn Dương Thiều Quang — Animated Hero Banner" />
+<img src="./assets/hero.svg" width="100%" alt="Nguyễn Dương Thiều Quang" />
 
 <!-- Animated Terminal Typing SVG -->
 <a href="https://github.com/quangnguyen0303-maker">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+DeskPilot+%E2%80%94+C%2B%2B20+%2B+pybind11+%2B+PySide6+%2B+SQLite;Computer+Science+Student+%40+HCMUT;Systems+Programming+%C2%B7+Algorithms+%C2%B7+Mathematical+Modeling;Open+to+Collaborations+%26+Engineering+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2600&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+DeskPilot+%E2%80%94+C%2B%2B20+%2B+pybind11+%2B+PySide6+%2B+SQLite;Computer+Science+Student+%40+HCMUT;Systems+Programming+%C2%B7+Algorithms+%C2%B7+Mathematical+Modeling;Open+to+Collaborations+%26+Engineering+Opportunities" alt="Typing Animation" />
 </a>
 
 <!-- Contact & Live Profile Views Badges -->
@@ -22,14 +22,14 @@
   <img src="https://komarev.com/ghpvc/?username=quangnguyen0303-maker&label=Profile%20Views&color=0EA5E9&style=for-the-badge" alt="Profile Views" />
 </p>
 
-<img src="./assets/divider.svg" width="100%" alt="Animated Divider" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 <!-- Custom Animated Terminal Profile Card -->
-<img src="./assets/terminal.svg" width="96%" alt="Animated Terminal Profile" />
+<img src="./assets/terminal.svg" width="96%" alt="Developer Profile Terminal" />
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="Animated Divider" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ### Featured Projects
 
@@ -43,13 +43,13 @@
 - **Automata (M3):** Designed 4 minimal scheduling-rule DFAs (`R1–R4`), reducing the minimized product DFA from `1,204` to `296` states (`75.4%`).
 - **Dynamics & Report (M4–M5):** Modeled discrete weekly fatigue dynamics, equilibrium, Jacobian stability (`κ* ≈ 5.6042`), and authored the final LaTeX report.
 
-<img src="./assets/divider.svg" width="100%" alt="Animated Divider" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 ### Tech Stack
 
 <div align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,py,qt,sqlite,git,github,vscode,latex&theme=dark" alt="Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,py,qt,sqlite,git,github,vscode,latex&theme=dark" alt="Tech Stack" />
   </a>
   <br /><br />
   <img src="https://img.shields.io/badge/C++20-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++20" />
@@ -59,28 +59,22 @@
   <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="Animated Divider" />
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-### GitHub Analytics & Achievements
+### GitHub Analytics
 
 <div align="center">
-  <!-- GitHub Stats & Streak Cards -->
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=quangnguyen0303-maker&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0B1120&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0" alt="GitHub Stats" />
-  <img height="160" src="https://streak-stats.demolab.com?user=quangnguyen0303-maker&theme=tokyonight&hide_border=true&background=0B1120&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  <img width="94%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=quangnguyen0303-maker&theme=tokyonight" alt="GitHub Activity Overview" />
   <br /><br />
-  <!-- Live Contribution Activity Graph -->
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=quangnguyen0303-maker&bg_color=0B1120&color=38BDF8&line=0EA5E9&point=E0F2FE&area=true&hide_border=true" alt="Activity Graph" />
+  <img height="170" src="https://streak-stats.demolab.com?user=quangnguyen0303-maker&theme=tokyonight&hide_border=true&background=0B1120&ring=38BDF8&fire=00FF66&currStreakLabel=38BDF8" alt="GitHub Streak" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=quangnguyen0303-maker&theme=tokyonight" alt="GitHub Stats" />
   <br /><br />
-  <!-- GitHub Profile Trophies -->
-  <img width="96%" src="https://github-profile-trophy.vercel.app/?username=quangnguyen0303-maker&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6&margin-w=10" alt="GitHub Trophies" />
-  <br /><br />
-  <!-- Automated Contribution Snake Game -->
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/quangnguyen0303-maker/quangnguyen0303-maker/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/quangnguyen0303-maker/quangnguyen0303-maker/output/github-snake.svg" />
-    <img alt="Contribution Snake Animation" src="https://raw.githubusercontent.com/quangnguyen0303-maker/quangnguyen0303-maker/output/github-snake-dark.svg" width="100%" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/quangnguyen0303-maker/quangnguyen0303-maker/output/github-snake-dark.svg" width="100%" />
   </picture>
 </div>
 
 <!-- Parallax Animated Wave Footer -->
-<img src="./assets/footer.svg" width="100%" alt="Animated Wave Footer" />
+<img src="./assets/footer.svg" width="100%" alt="" />
